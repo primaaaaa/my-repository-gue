@@ -47,7 +47,7 @@ export class ProjectsComponent {
           'Rekomendasi alternatif konsumsi yang lebih sehat berdasarkan profil nutrisi produk'
         ],
         liveUrl: null,
-        repoUrl: '#',
+        repoUrl: 'https://github.com/nfkhrie26/darkim',
         photos: [
           { title: 'Tampilan Utama Pemindai & Analisis', image: 'assets/project-ui/darkim/darkim-app.png', color: '#00d084' },
           { title: 'Pemindai Kamera & Input Kemasan Produk', image: 'assets/project-ui/darkim/darkim-scanner.png', color: '#00874e' },
@@ -78,7 +78,7 @@ export class ProjectsComponent {
           'Integrasi asisten cerdas Gemini API untuk konsultasi dan pencarian rujukan cepat'
         ],
         liveUrl: 'https://medigo.free.nf',
-        repoUrl: '#',
+        repoUrl: 'https://github.com/misaelfpd/medigo',
         photos: [
           { title: 'Landing Page MediGo', image: 'assets/project-ui/medigo/landing-page.png', color: '#0c5c84' },
           { title: 'Beranda Utama & Dashboard', image: 'assets/project-ui/medigo/beranda.png', color: '#0c4a6e' },
@@ -116,7 +116,7 @@ export class ProjectsComponent {
           'Arsitektur web modern berbasis Next.js, backend Express JS, dan manajemen database SQL terstruktur'
         ],
         liveUrl: null,
-        repoUrl: '#',
+        repoUrl: 'https://github.com/primaaaaa/beabot-frontend',
         photos: [
           { title: 'Landing Page Beabot', image: 'assets/project-ui/beabot/landing-page.png', color: '#581c87' },
           { title: 'Dashboard Simulasi Wawancara', image: 'assets/project-ui/beabot/Beabot-dashboard.png', color: '#6b21a8' },
@@ -149,7 +149,7 @@ export class ProjectsComponent {
           'Integrasi rute lokasi dan panduan wisata terintegrasi di kawasan Luwihaja Hill'
         ],
         liveUrl: null,
-        repoUrl: '#',
+        repoUrl: 'https://github.com/primaaaaa/luwihaja-hill',
         photos: [
           { title: 'Beranda & Informasi Utama', image: 'assets/project-ui/luwihaja-hill/home beranda.png', color: '#1f4325' },
           { title: 'Katalog Pilihan Tipe Akomodasi', image: 'assets/project-ui/luwihaja-hill/Akomodasi.png', color: '#275830' },
@@ -185,7 +185,7 @@ export class ProjectsComponent {
           'Sinkronisasi data real-time berbasis NoSQL MongoDB dengan backend responsif'
         ],
         liveUrl: null,
-        repoUrl: '#',
+        repoUrl: 'https://github.com/azariabenGhub/WertugoMobile',
         photos: [
           { title: 'Beranda Eksplorasi Wisata', image: 'assets/project-ui/wertugo/Beranda (2).png', color: '#14532d' },
           { title: 'Halaman Utama Pengguna (Home)', image: 'assets/project-ui/wertugo/Home (User).png', color: '#c2410c' },
@@ -217,7 +217,7 @@ export class ProjectsComponent {
           'Arsitektur web modern performa tinggi dengan Next.js & Tailwind CSS, ditenagai backend Python dan database SQL terstruktur'
         ],
         liveUrl: null,
-        repoUrl: '#',
+        repoUrl: 'https://github.com/Haitsam06/BogorSehat',
         photos: [
           { title: 'Beranda Utama BogorSehat', image: 'assets/project-ui/bogor-sehat/Beranda (1).png', color: '#0d9488' },
           { title: 'Peta Interaktif Faskes', image: 'assets/project-ui/bogor-sehat/Peta Interaktif.png', color: '#0284c7' },
