@@ -233,6 +233,41 @@ export class ProjectsComponent {
           { name: 'Rafid Wahyu Aditya', role: 'Backend Developer dan Data Engineer' },
           { name: 'Cahyaning Sessa Lestari', role: 'UI/UX dan Quality Assurance' }
         ]
+      },
+      {
+        id: 'sipeka',
+        title: 'SiPeka',
+        shape: 'contour',
+        subtitle: 'Sistem Informasi Prediksi Volume Pengangkutan Sampah pada Badan Air DKI Jakarta',
+        logoTexture: 'assets/projects/sipeka_pixel.png',
+        logoRaw: 'assets/projects/sipeka_raw.png',
+        themeColor: '#15803d',
+        accentColor: '#f97316',
+        rimColor: 0x15803d,
+        description: 'Aplikasi web berbasis Laravel 13 dan FastAPI untuk memantau titik saluran PHB, sungai, dan waduk, memprediksi volume pengangkutan sampah harian (m³) menggunakan model Machine Learning PySpark LinearRegression, serta mengestimasi kebutuhan armada truk dan personil UPK Badan Air di 5 wilayah DKI Jakarta.',
+        highlights: [
+          'Prediksi volume pengangkutan sampah harian (m³) dan estimasi kebutuhan armada truk serta personil UPK Badan Air di 5 wilayah DKI Jakarta',
+          'Integrasi model Machine Learning PySpark LinearRegression via FastAPI dengan fallback otomatis Python CLI Bridge (NumPy & h5py)',
+          'Pemantauan 974 titik saluran PHB/sungai/waduk lengkap dengan pencarian, input laporan lapangan, dan rute GIS interaktif Leaflet'
+        ],
+        liveUrl: null,
+        repoUrl: 'https://github.com/primaaaaa/si-peka',
+        photos: [
+          { title: 'Ringkasan Dashboard SiPeka', image: 'assets/project-ui/sipeka/dashboard.png', color: '#15803d' },
+          { title: 'Prediksi Volume Sampah & Armada', image: 'assets/project-ui/sipeka/prediksi-sampah.png', color: '#f97316' },
+          { title: 'Daftar Titik Pantau & Kedaruratan', image: 'assets/project-ui/sipeka/daftar-titik-pantau.png', color: '#166534' },
+          { title: 'Peta Sebaran Titik Badan Air', image: 'assets/project-ui/sipeka/peta-titik.png', color: '#15803d' },
+          { title: 'Pengecekan Rute GIS Titik Badan Air', image: 'assets/project-ui/sipeka/pengecekan-rute-titik-badan-air.png', color: '#ea580c' },
+          { title: 'Penginputan Laporan Lapangan', image: 'assets/project-ui/sipeka/Penginputan Laporan.png', color: '#16a34a' }
+        ],
+        techStack: ['laravel', 'tailwind', 'sql', 'python'],
+        otherTech: ['Apache Spark', 'Google Colab'],
+        team: [
+          { name: 'Muhammad Prima Yudhistira', role: 'Project Manager, QA, Web Developer' },
+          { name: 'Raditya Hafiz Utomo', role: 'UI/UX - Web Developer' },
+          { name: 'Arya Prasetya Putra Albani', role: 'Machine Learning Engineer' },
+          { name: 'Anandra Dandi Anugrah', role: 'Machine Learning Engineer' }
+        ]
       }
     ];
 
